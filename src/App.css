@@ -1,0 +1,27 @@
+.product-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  input {
+    width: 50%;
+    height: 40px;
+
+  }
+  textarea{
+    width: 50%;
+    height: 80px;
+  }
+  button {
+    width: 50%;
+    height: 40px;
+    
+  }
+}
